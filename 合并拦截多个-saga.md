@@ -1,3 +1,4 @@
+```
 import {takeEvery, takeLatest, call} from 'redux-saga/effects'
 import mark from './mark'
 import answer from './answer'
@@ -22,3 +23,5 @@ export default function* () {
   })
   yield takeLatest(UI_SHOW_NOTIFICATION, showNotification)
 }
+```
+
